@@ -15,10 +15,15 @@ export default async function handler(req, res) {
   let page;
   try { page = new URL(field('page_url', 500)); } catch { return res.status(400).json({ error: 'Invalid page.' }); }
   if (page.origin !== origin) return res.status(400).json({ error: 'Invalid page.' });
+  const [firstName, ...lastNameParts] = name.split(/\s+/);
   try {
     const response = await fetch(webhook, {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ name, email, phone, interest, message, link, brand: 'Nature’s Bazaar', form_name: 'Website inquiry', page_url: page.href }),
+      body: JSON.stringify({
+        name, first_name: firstName, last_name: lastNameParts.join(' '),
+        email, phone, interest, message, details: message, link,
+        brand: 'Nature’s Bazaar', form_name: 'Website inquiry', page_url: page.href,
+      }),
       signal: AbortSignal.timeout(10000),
     });
     if (!response.ok) throw new Error('Delivery failed');
