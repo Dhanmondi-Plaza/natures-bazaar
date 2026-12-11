@@ -137,6 +137,15 @@ for (const button of document.querySelectorAll('[data-filter]')) {
     selectedDepartment = button.dataset.filter;
     for (const option of document.querySelectorAll('[data-filter]')) option.setAttribute('aria-pressed', String(option === button));
     filterProducts();
+    if (matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+      let order = 0;
+      for (const row of productRows) {
+        row.getAnimations().forEach(animation => animation.cancel());
+        if (row.hidden) continue;
+        row.animate([{opacity:.5, transform:'translateY(9px)'}, {opacity:1, transform:'none'}],
+          {duration:260, delay:Math.min(order++, 5)*26, easing:'ease-out', fill:'backwards'});
+      }
+    }
   });
 }
 function filterProducts() {
