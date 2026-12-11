@@ -40,3 +40,12 @@
   .catalog-filters{gap:6px}
   .catalog-filters button{padding:6px 12px}
 }
+
+/* Keep language choice available without covering products or form actions. */
+body{padding-bottom:0}
+.nav .languagebar{position:relative;inset:auto;z-index:2;margin-left:auto}
+.nav .lang-picker summary{min-width:0;min-height:44px;gap:7px;padding:7px 10px;background:transparent;border:1px solid #82907a;border-radius:6px;box-shadow:none;color:var(--ink)}
+.nav .lang-current-name{font:600 .9rem/1.35 var(--body-face);color:var(--ink)}
+.nav .lang-chevron{stroke:currentColor}
+.nav .lang-options{top:calc(100% + 6px);bottom:auto;max-height:min(60dvh,420px)}
+@media(max-width:760px){.nav .menu{margin-left:8px}.nav .lang-current-flag{display:none}.nav .lang-options{right:-45px}}
