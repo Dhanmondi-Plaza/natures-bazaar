@@ -79,7 +79,13 @@ window.SITE_TRANSLATIONS = {
     "Your inquiry was sent. Thank you.": "আপনার অনুসন্ধান পাঠানো হয়েছে। ধন্যবাদ।",
     "Our South Asian grocery is planned for the first floor inside Dhanmondi Plaza at 167-14 Hillside Avenue in Jamaica, Queens. Tell us which brand or pack size belongs on your shelf.": "কুইন্সের জ্যামাইকায় 167-14 Hillside Avenue ঠিকানায় ধানমন্ডি প্লাজার রাস্তার সমতলের প্রথম তলায় আমাদের দক্ষিণ এশীয় মুদির দোকান খোলার পরিকল্পনা রয়েছে। কোন ব্র্যান্ড বা মাপের প্যাক চান, আমাদের জানান।",
     "First floor inside Dhanmondi Plaza · 167-14 Hillside Avenue · Jamaica, Queens": "ধানমন্ডি প্লাজার প্রথম তলা (রাস্তার সমতলে) · 167-14 Hillside Avenue · জ্যামাইকা, কুইন্স",
-    "Pearl & Leaf, a café and tea counter, is planned inside the market.": "বাজারের ভেতরে পার্ল অ্যান্ড লিফ নামে একটি ক্যাফে ও চায়ের কাউন্টার খোলার পরিকল্পনা রয়েছে।"
+    "Pearl & Leaf, a café and tea counter, is planned inside the market.": "বাজারের ভেতরে পার্ল অ্যান্ড লিফ নামে একটি ক্যাফে ও চায়ের কাউন্টার খোলার পরিকল্পনা রয়েছে।",
+    "Filter products": "পণ্য বাছাই",
+    "All products": "সব পণ্য",
+    "Rice": "চাল",
+    "Dal": "ডাল",
+    "Pantry & frozen": "রান্নার ও হিমায়িত পণ্য",
+    "Fish": "মাছ"
   },
   "es": {
     "Nature’s Bazaar — Coming soon in Jamaica, Queens": "Nature’s Bazaar — Próximamente en Jamaica, Queens",
@@ -161,7 +167,13 @@ window.SITE_TRANSLATIONS = {
     "Your inquiry was sent. Thank you.": "Su consulta fue enviada. Gracias.",
     "Our South Asian grocery is planned for the first floor inside Dhanmondi Plaza at 167-14 Hillside Avenue in Jamaica, Queens. Tell us which brand or pack size belongs on your shelf.": "Nuestra tienda de alimentos del sur de Asia está prevista en la planta baja de Dhanmondi Plaza, en 167-14 Hillside Avenue, Jamaica, Queens. Dinos qué marca o tamaño de envase te gustaría encontrar.",
     "First floor inside Dhanmondi Plaza · 167-14 Hillside Avenue · Jamaica, Queens": "Planta baja de Dhanmondi Plaza · 167-14 Hillside Avenue · Jamaica, Queens",
-    "Pearl & Leaf, a café and tea counter, is planned inside the market.": "Dentro del mercado está previsto Pearl & Leaf, un café con mostrador de té."
+    "Pearl & Leaf, a café and tea counter, is planned inside the market.": "Dentro del mercado está previsto Pearl & Leaf, un café con mostrador de té.",
+    "Filter products": "Filtrar productos",
+    "All products": "Todos los productos",
+    "Rice": "Arroz",
+    "Dal": "Legumbres",
+    "Pantry & frozen": "Despensa y congelados",
+    "Fish": "Pescado"
   },
   "zh-CN": {
     "Nature’s Bazaar — Coming soon in Jamaica, Queens": "Nature’s Bazaar — 即将在牙买加、皇后区推出",
@@ -243,7 +255,13 @@ window.SITE_TRANSLATIONS = {
     "Your inquiry was sent. Thank you.": "您的咨询已发送。谢谢。",
     "Our South Asian grocery is planned for the first floor inside Dhanmondi Plaza at 167-14 Hillside Avenue in Jamaica, Queens. Tell us which brand or pack size belongs on your shelf.": "我们的南亚食品店计划开在皇后区牙买加社区 167-14 Hillside Avenue 的 Dhanmondi Plaza 一楼。告诉我们你希望买到的品牌或包装规格。",
     "First floor inside Dhanmondi Plaza · 167-14 Hillside Avenue · Jamaica, Queens": "Dhanmondi Plaza 内一楼 · 167-14 Hillside Avenue · 皇后区牙买加社区",
-    "Pearl & Leaf, a café and tea counter, is planned inside the market.": "店内计划开设 Pearl & Leaf 咖啡茶饮吧。"
+    "Pearl & Leaf, a café and tea counter, is planned inside the market.": "店内计划开设 Pearl & Leaf 咖啡茶饮吧。",
+    "Filter products": "筛选商品",
+    "All products": "全部商品",
+    "Rice": "大米",
+    "Dal": "豆类",
+    "Pantry & frozen": "常温与冷冻食品",
+    "Fish": "鱼类"
   },
   "hi": {
     "Nature’s Bazaar — Coming soon in Jamaica, Queens": "नेचर्स बाज़ार — जल्द आ रहा है जमैका, क्वींस में",
@@ -320,6 +338,12 @@ window.SITE_TRANSLATIONS = {
     "Your inquiry was sent. Thank you.": "आपका संदेश भेज दिया गया। धन्यवाद।",
     "Our South Asian grocery is planned for the first floor inside Dhanmondi Plaza at 167-14 Hillside Avenue in Jamaica, Queens. Tell us which brand or pack size belongs on your shelf.": "हमारी दक्षिण एशियाई किराना दुकान जमैका, क्वींस में 167-14 Hillside Avenue पर धनमंडी प्लाज़ा के अंदर सड़क के स्तर वाली पहली मंज़िल पर प्रस्तावित है। हमें बताएँ कि आपको कौन सा ब्रांड या पैक चाहिए।",
     "First floor inside Dhanmondi Plaza · 167-14 Hillside Avenue · Jamaica, Queens": "धनमंडी प्लाज़ा के अंदर पहली मंज़िल (सड़क के स्तर पर) · 167-14 Hillside Avenue · जमैका, क्वींस",
-    "Pearl & Leaf, a café and tea counter, is planned inside the market.": "बाज़ार के अंदर पर्ल ऐंड लीफ़ नाम का एक कैफ़े और चाय का काउंटर भी प्रस्तावित है।"
+    "Pearl & Leaf, a café and tea counter, is planned inside the market.": "बाज़ार के अंदर पर्ल ऐंड लीफ़ नाम का एक कैफ़े और चाय का काउंटर भी प्रस्तावित है।",
+    "Filter products": "उत्पाद छाँटें",
+    "All products": "सभी उत्पाद",
+    "Rice": "चावल",
+    "Dal": "दाल",
+    "Pantry & frozen": "रसोई और फ़्रोजन उत्पाद",
+    "Fish": "मछली"
   }
 };
