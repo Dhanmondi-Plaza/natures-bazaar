@@ -21,11 +21,13 @@ export default async function handler(req, res) {
   "Other inquiry": "general"
 };
   const route = routes[interest];
-  const webhook = process.env.VERCEL_ENV === 'preview' ? process.env.PREVIEW_GHL_WEBHOOK_URL : process.env[`GHL_WEBHOOK_${route.toUpperCase()}_URL`] || process.env.GHL_WEBHOOK_URL;
+  const webhook = process.env.VERCEL_ENV === 'preview'
+    ? process.env.PREVIEW_GHL_WEBHOOK_URL
+    : process.env.VERCEL_ENV === 'production' ? (process.env[`GHL_WEBHOOK_${route.toUpperCase()}_URL`] || process.env.GHL_WEBHOOK_URL) : undefined;
   if (!webhook) return res.status(503).json({ error: "Inquiries are temporarily unavailable." });
   try {
     const destination = new URL(webhook);
-    if (destination.protocol !== 'https:' || destination.username || destination.password) throw new Error();
+    if (destination.origin !== 'https://services.leadconnectorhq.com' || destination.username || destination.password) throw new Error();
   } catch { return res.status(503).json({ error: 'Inquiries are temporarily unavailable.' }); }
   let page;
   try { page = new URL(field('page_url', 500)); } catch { return res.status(400).json({ error: 'Invalid page.' }); }

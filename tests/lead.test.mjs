@@ -1,3 +1,4 @@
+process.env.VERCEL_ENV = 'production'; // Synthetic endpoint, fetch mocked below.
 import assert from 'node:assert/strict';
 import handler from '../api/lead.js';
 
@@ -8,7 +9,7 @@ const run = async request => {
   return handler(request,res);
 };
 
-process.env.GHL_WEBHOOK_URL='https://example.test/webhook';
+process.env.GHL_WEBHOOK_URL='https://services.leadconnectorhq.com/hooks/test';
 let sent;
 global.fetch=async (_url,options)=>{sent=JSON.parse(options.body);return {ok:true};};
 const valid={name:'  Samira  Khan Rahman  ',email:'test@example.com',phone:'',interest:'Supplier inquiry',message:'  First line.\nSecond line.  ',link:'',page_url:'https://www.naturesbazaarnyc.com/'};

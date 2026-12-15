@@ -1,5 +1,5 @@
 window.SITE_TRANSLATIONS = {
-  "bn": {
+  "bn": {"Part of DM Plaza":"DM Plaza-র অংশ","Explore brands ↗":"ব্র্যান্ড দেখুন ↗","Privacy":"গোপনীয়তা","Terms":"শর্তাবলি","Careers":"চাকরি",
     "Nature’s Bazaar — Coming soon in Jamaica, Queens": "Nature’s Bazaar — জ্যামাইকা, কুইন্সে শীঘ্রই আসছে",
     "Skip to content": "বিষয়বস্তু এড়িয়ে যান",
     "Store opening date to be confirmed": "দোকান খোলার তারিখ এখনও নির্ধারিত হয়নি",
@@ -87,7 +87,7 @@ window.SITE_TRANSLATIONS = {
     "Pantry & frozen": "রান্নার ও হিমায়িত পণ্য",
     "Fish": "মাছ"
   },
-  "es": {
+  "es": {"Part of DM Plaza":"Parte de DM Plaza","Explore brands ↗":"Ver marcas ↗","Privacy":"Privacidad","Terms":"Términos","Careers":"Empleo",
     "Nature’s Bazaar — Coming soon in Jamaica, Queens": "Nature’s Bazaar — Próximamente en Jamaica, Queens",
     "Skip to content": "Saltar al contenido",
     "Store opening date to be confirmed": "Fecha de apertura por confirmar",
@@ -175,7 +175,7 @@ window.SITE_TRANSLATIONS = {
     "Pantry & frozen": "Despensa y congelados",
     "Fish": "Pescado"
   },
-  "zh-CN": {
+  "zh-CN": {"Part of DM Plaza":"DM Plaza 旗下","Explore brands ↗":"探索品牌 ↗","Privacy":"隐私","Terms":"条款","Careers":"招聘",
     "Nature’s Bazaar — Coming soon in Jamaica, Queens": "Nature’s Bazaar — 即将在牙买加、皇后区推出",
     "Skip to content": "跳至内容",
     "Store opening date to be confirmed": "门店开业日期待定",
@@ -263,7 +263,7 @@ window.SITE_TRANSLATIONS = {
     "Pantry & frozen": "常温与冷冻食品",
     "Fish": "鱼类"
   },
-  "hi": {
+  "hi": {"Part of DM Plaza":"DM Plaza का हिस्सा","Explore brands ↗":"ब्रांड देखें ↗","Privacy":"गोपनीयता","Terms":"शर्तें","Careers":"करियर",
     "Nature’s Bazaar — Coming soon in Jamaica, Queens": "नेचर्स बाज़ार — जल्द आ रहा है जमैका, क्वींस में",
     "Skip to content": "मुख्य सामग्री पर जाएँ",
     "Store opening date to be confirmed": "दुकान खुलने की तारीख अभी तय नहीं हुई है",
