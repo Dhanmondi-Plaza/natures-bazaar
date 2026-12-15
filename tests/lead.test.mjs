@@ -28,5 +28,5 @@ assert.equal(sent.details,'');
 assert.equal((await run(req({...valid,email:'bad'}))).status,400);
 assert.equal((await run({...req(valid),headers:{...req(valid).headers,origin:'https://evil.example'}})).status,403);
 global.fetch=async()=>({ok:false});
-assert.equal((await run(req(valid))).status,502);
+assert.equal((await run(req({...valid,message:'Unconfirmed inquiry'}))).status,502);
 
