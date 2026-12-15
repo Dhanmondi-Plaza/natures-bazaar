@@ -19,6 +19,7 @@ export default async function handler(req, res) {
     const destination = new URL(webhook);
     if (destination.protocol !== 'https:' || destination.username || destination.password) throw new Error();
   } catch { return res.status(503).json({ error: 'Inquiries are temporarily unavailable.' }); }
+  const utm=Object.fromEntries(['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].filter(k=>typeof body[k]==='string'&&/^[a-zA-Z0-9_-]{1,64}$/.test(body[k])).map(k=>[k,body[k]]));
   let page;
   try { page = new URL(field('page_url', 500)); } catch { return res.status(400).json({ error: 'Invalid page.' }); }
   if (page.origin !== origin) return res.status(400).json({ error: 'Invalid page.' });
@@ -30,11 +31,21 @@ export default async function handler(req, res) {
       body: JSON.stringify({
         name, first_name: firstName, last_name: lastNameParts.join(' '),
         email, phone, interest, message, details: message, link,
-        brand: 'Nature’s Bazaar', form_name: 'Website inquiry', email_consent: interest === 'Opening updates' ? 'yes' : 'no', sms_consent: 'no', page_url: page.origin + '/',
+        ...utm, brand: 'Nature’s Bazaar', form_name: 'Website inquiry', email_consent: interest === 'Opening updates' ? 'yes' : 'no', sms_consent: 'no', page_url: page.origin + '/',
       }),
       signal: AbortSignal.timeout(10000),
     });
     if (!response.ok) throw new Error('Delivery failed');
+    if(process.env.BIO_RECEIPT_KEY && utm.utm_source && utm.utm_campaign && utm.utm_term){
+      try{
+        const result=await fetch('https://www.dhanmondiplaza.com/api/bio',{
+          method:'POST',redirect:'error',signal:AbortSignal.timeout(2200),
+          headers:{'Content-Type':'application/json',Authorization:'Bearer '+process.env.BIO_RECEIPT_KEY},
+          body:JSON.stringify({brand:'natures-bazaar',platform:utm.utm_source,campaign:utm.utm_campaign,action:utm.utm_term})
+        });
+        if(!result.ok)console.warn('Bio reporting unavailable');
+      }catch{console.warn('Bio reporting unavailable')}
+    }
     return res.status(200).json({ ok: true });
   } catch {
     return res.status(502).json({ error: 'Could not send your inquiry. Please try again.' });
