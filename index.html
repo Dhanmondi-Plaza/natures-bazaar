@@ -125,7 +125,7 @@ const form=document.querySelector('form'),feedback=document.querySelector('.feed
 form.addEventListener('submit',async e=>{
  e.preventDefault();if(!form.reportValidity()||submit.disabled)return;
  const data=new FormData(form),value=key=>String(data.get(key)||'').trim();
- const payload={interest:value('Interest'),name:value('Name'),email:value('Email'),phone:value('Phone (optional)'),link:value('Website or portfolio (optional)'),message:value('Details'),page_url:location.origin+location.pathname};
+ const payload={...window.dmCampaignFields?.(),interest:value('Interest'),name:value('Name'),email:value('Email'),phone:value('Phone (optional)'),link:value('Website or portfolio (optional)'),message:value('Details'),page_url:location.origin+location.pathname};
  submit.disabled=true;feedback.textContent=siteT('Sending…');
  try{
   const response=await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
