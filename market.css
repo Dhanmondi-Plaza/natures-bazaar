@@ -49,3 +49,30 @@ body{padding-bottom:0}
 .nav .lang-chevron{stroke:currentColor}
 .nav .lang-options{top:calc(100% + 6px);bottom:auto;max-height:min(60dvh,420px)}
 @media(max-width:760px){.nav .menu{margin-left:8px}.nav .lang-current-flag{display:none}.nav .lang-options{right:-45px}}
+
+/* Reserve the stacked actions while the display fonts load. */
+@media(min-width:761px) {
+  .bazaar .hero .actions {flex-direction:column;align-items:flex-start}
+}
+@font-face {
+  font-family:"Market fallback";
+  src:local("Arial");
+  size-adjust:105%;
+}
+.bazaar {--body-face:"DM Sans","Market fallback",Arial,sans-serif}
+.bazaar .nav-brand-logo {aspect-ratio:640/357}
+#message {scroll-margin-block:100px 30px}
+@media (prefers-reduced-motion:no-preference) {
+  @keyframes produce-settle {from{transform:scale(1.045)}to{transform:scale(1)}}
+  .product-hero {overflow:hidden}
+  .product-hero img {animation:produce-settle 1.45s cubic-bezier(.22,.68,.26,1)}
+  .catalog-filters button {transition:background-color 150ms ease,color 150ms ease,border-color 150ms ease}
+  .catalog-filters button:active {transform:scale(.98)}
+  #planned-products li {transition:border-color 150ms ease,background-color 150ms ease}
+  .navlinks.open {animation:market-enter 180ms ease-out}
+  @keyframes market-enter {from{opacity:.5;transform:translateY(-5px)}}
+}
+#planned-products li:focus-within {border-color:#2c633c;background:#f1f5e7}
+@media (hover:hover) {
+  #planned-products li:hover,.catalog-filters button[aria-pressed=false]:hover {border-color:#2c633c;background:#f1f5e7}
+}

@@ -17,7 +17,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; default-src 'self'; script-src 'self' https://www.googletagmanager.com 'sha256-aNBrs+VplGh8aW3xb4Xz7pWDn7UgAJJ0//MRL00L52k=' 'sha256-qEPSooJq4qVQlZXaz+Kgps7Dyp7puV08KStX2ikBiYQ=' 'sha256-WfY9RN1StoEz2Q/3H68FKRRsr1zJkTBeAgIWhDyrpO8=' 'sha256-E+hRRqkFDzT8kT96WI4kuDQtb8fx4rudEXlAqrycmjE=' 'sha256-glWa5y0Qzl1H0TUU5V0p4qwdiZY7zpFsPqQei1PQQ10='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com; font-src 'self' data:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'none'"
+          "value": "base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; default-src 'self'; script-src 'self' https://www.googletagmanager.com 'sha256-aNBrs+VplGh8aW3xb4Xz7pWDn7UgAJJ0//MRL00L52k=' 'sha256-qEPSooJq4qVQlZXaz+Kgps7Dyp7puV08KStX2ikBiYQ=' 'sha256-WfY9RN1StoEz2Q/3H68FKRRsr1zJkTBeAgIWhDyrpO8=' 'sha256-E+hRRqkFDzT8kT96WI4kuDQtb8fx4rudEXlAqrycmjE=' 'sha256-H2oXvt5+v8i6+JmYgP9CMgbfyKkDx4Uxc6nzXw9BzSs='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com; font-src 'self' data:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'none'"
         },
         {
           "key": "Permissions-Policy",
