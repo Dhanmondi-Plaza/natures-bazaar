@@ -31,6 +31,16 @@
       "source": "/index.html",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/desi-dragon/index.html",
+      "destination": "https://www.desidragonnyc.com/",
+      "permanent": true
+    },
+    {
+      "source": "/pearl-and-leaf/index.html",
+      "destination": "https://www.pearlandleafnyc.com/",
+      "permanent": true
     }
   ]
 }
